@@ -1,0 +1,32 @@
+{
+  "totals": {
+    "clients": 12,
+    "processes": 12,
+    "avgDurationDays": 380,
+    "newMovementsThisWeek": 18
+  },
+  "processesByArea": [
+    { "area": "Cível", "count": 4 },
+    { "area": "Trabalhista", "count": 3 },
+    { "area": "Tributário", "count": 2 },
+    { "area": "Família", "count": 1 },
+    { "area": "Consumidor", "count": 1 },
+    { "area": "Empresarial", "count": 1 }
+  ],
+  "movementsPerWeek": [
+    { "week": "W-5", "count": 6 },
+    { "week": "W-4", "count": 9 },
+    { "week": "W-3", "count": 11 },
+    { "week": "W-2", "count": 8 },
+    { "week": "W-1", "count": 12 },
+    { "week": "W0", "count": 18 }
+  ],
+  "topClients": [
+    { "name": "Maria Silva", "processes": 3, "movements": 12 },
+    { "name": "Acme Ltda", "processes": 2, "movements": 9 },
+    { "name": "Carlos Souza", "processes": 2, "movements": 7 },
+    { "name": "BetaTech S/A", "processes": 1, "movements": 5 },
+    { "name": "Delta Serviços Ltda", "processes": 1, "movements": 4 }
+  ]
+}
+

@@ -1,0 +1,6 @@
+[
+  { "id": "a1", "at": "2024-10-03T12:00:01.000Z", "user": "admin@lexos.app", "action": "VIEW", "resource": "process:0001234-56.2024.8.26.0100" },
+  { "id": "a2", "at": "2024-10-03T12:02:33.000Z", "user": "demo@lexos.app", "action": "VIEW", "resource": "cliente:c1" },
+  { "id": "a3", "at": "2024-10-03T12:05:12.000Z", "user": "demo@lexos.app", "action": "EXPORT", "resource": "clientes.csv" }
+]
+

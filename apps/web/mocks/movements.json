@@ -1,0 +1,33 @@
+[
+  { "process_id": "0001234-56.2024.8.26.0100", "data": "2024-09-12", "descricao": "Juntada de petição" },
+  { "process_id": "0001234-56.2024.8.26.0100", "data": "2024-10-03", "descricao": "Conclusos para decisão" },
+
+  { "process_id": "0009876-54.2023.8.26.0001", "data": "2023-07-18", "descricao": "Audiência redesignada" },
+  { "process_id": "0009876-54.2023.8.26.0001", "data": "2023-09-02", "descricao": "Vista às partes" },
+
+  { "process_id": "0012345-67.2022.8.26.0500", "data": "2023-02-10", "descricao": "Trânsito em julgado" },
+
+  { "process_id": "0002222-11.2024.8.26.0002", "data": "2024-08-21", "descricao": "Distribuição por sorteio" },
+  { "process_id": "0002222-11.2024.8.26.0002", "data": "2024-09-01", "descricao": "Citação expedida" },
+
+  { "process_id": "0003333-22.2024.8.26.0003", "data": "2024-07-10", "descricao": "Juntada de documentos" },
+
+  { "process_id": "0004444-33.2023.8.26.0004", "data": "2023-05-03", "descricao": "Arquivado definitivamente" },
+
+  { "process_id": "0005555-44.2023.8.26.0005", "data": "2023-10-19", "descricao": "Audiência realizada" },
+  { "process_id": "0005555-44.2023.8.26.0005", "data": "2023-11-02", "descricao": "Conclusos para despacho" },
+
+  { "process_id": "0006666-55.2022.8.26.0006", "data": "2022-12-20", "descricao": "Pedido de vista" },
+
+  { "process_id": "0007777-66.2022.8.26.0007", "data": "2022-11-30", "descricao": "Despacho proferido" },
+  { "process_id": "0007777-66.2022.8.26.0007", "data": "2023-01-15", "descricao": "Juntada de contestação" },
+
+  { "process_id": "0008888-77.2021.8.26.0008", "data": "2021-09-07", "descricao": "Acordo homologado" },
+
+  { "process_id": "0009999-88.2021.8.26.0009", "data": "2022-02-11", "descricao": "Conclusos para sentença" },
+  { "process_id": "0009999-88.2021.8.26.0009", "data": "2022-03-01", "descricao": "Sentença proferida" },
+
+  { "process_id": "0010001-99.2020.8.26.0010", "data": "2020-08-23", "descricao": "Distribuído" },
+  { "process_id": "0010001-99.2020.8.26.0010", "data": "2021-01-10", "descricao": "Baixa definitiva" }
+]
+

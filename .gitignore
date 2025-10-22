@@ -1,0 +1,19 @@
+# dependencies
+node_modules
+
+# env
+.env
+.env.local
+apps/*/.env.local
+
+# next.js
+.next
+apps/*/.next
+
+# build
+dist
+build
+
+# macOS
+.DS_Store
+

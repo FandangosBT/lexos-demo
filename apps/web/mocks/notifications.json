@@ -1,0 +1,41 @@
+[
+  {
+    "id": "n1",
+    "cnj": "0001234-56.2024.8.26.0100",
+    "title": "Nova movimentação",
+    "message": "Juntada de petição",
+    "channel": "web",
+    "status": "novo",
+    "createdAt": "2024-10-03T12:00:00.000Z",
+    "logs": [
+      { "at": "2024-10-03T12:00:01.000Z", "status": "queued", "detail": "Criado via mock" }
+    ]
+  },
+  {
+    "id": "n2",
+    "cnj": "0009876-54.2023.8.26.0001",
+    "title": "Mudança de status",
+    "message": "Conclusos para decisão",
+    "channel": "email",
+    "status": "lido",
+    "createdAt": "2024-09-12T15:20:00.000Z",
+    "logs": [
+      { "at": "2024-09-12T15:20:01.000Z", "status": "sent", "detail": "E-mail enviado" },
+      { "at": "2024-09-12T15:22:33.000Z", "status": "opened", "detail": "Aberto pelo destinatário" }
+    ]
+  },
+  {
+    "id": "n3",
+    "cnj": "0012345-67.2022.8.26.0500",
+    "title": "Audiência marcada",
+    "message": "Audiência às 14:00",
+    "channel": "whatsapp",
+    "status": "falho",
+    "createdAt": "2024-08-10T09:10:00.000Z",
+    "logs": [
+      { "at": "2024-08-10T09:10:01.000Z", "status": "queued", "detail": "Criado via mock" },
+      { "at": "2024-08-10T09:10:04.000Z", "status": "failed", "detail": "Erro no provedor" }
+    ]
+  }
+]
+

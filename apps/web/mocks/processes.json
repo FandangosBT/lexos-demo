@@ -1,0 +1,15 @@
+[
+  { "cnj": "0001234-56.2024.8.26.0100", "cliente_id": "c1", "responsavel": "Dr. João", "area": "Cível", "status": "Em andamento" },
+  { "cnj": "0009876-54.2023.8.26.0001", "cliente_id": "c2", "responsavel": "Dra. Ana", "area": "Trabalhista", "status": "Aguardando movimentação" },
+  { "cnj": "0012345-67.2022.8.26.0500", "cliente_id": "c3", "responsavel": "Dr. Pedro", "area": "Tributário", "status": "Encerrado" },
+  { "cnj": "0002222-11.2024.8.26.0002", "cliente_id": "c4", "responsavel": "Dra. Bia", "area": "Cível", "status": "Em andamento" },
+  { "cnj": "0003333-22.2024.8.26.0003", "cliente_id": "c5", "responsavel": "Dr. Lucas", "area": "Empresarial", "status": "Em andamento" },
+  { "cnj": "0004444-33.2023.8.26.0004", "cliente_id": "c6", "responsavel": "Dra. Bia", "area": "Cível", "status": "Encerrado" },
+  { "cnj": "0005555-44.2023.8.26.0005", "cliente_id": "c7", "responsavel": "Dr. João", "area": "Trabalhista", "status": "Em andamento" },
+  { "cnj": "0006666-55.2022.8.26.0006", "cliente_id": "c8", "responsavel": "Dra. Ana", "area": "Família", "status": "Aguardando movimentação" },
+  { "cnj": "0007777-66.2022.8.26.0007", "cliente_id": "c9", "responsavel": "Dr. Pedro", "area": "Cível", "status": "Em andamento" },
+  { "cnj": "0008888-77.2021.8.26.0008", "cliente_id": "c10", "responsavel": "Dr. Lucas", "area": "Consumidor", "status": "Encerrado" },
+  { "cnj": "0009999-88.2021.8.26.0009", "cliente_id": "c11", "responsavel": "Dra. Bia", "area": "Cível", "status": "Em andamento" },
+  { "cnj": "0010001-99.2020.8.26.0010", "cliente_id": "c12", "responsavel": "Dr. João", "area": "Trabalhista", "status": "Encerrado" }
+]
+

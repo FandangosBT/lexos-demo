@@ -1,0 +1,15 @@
+[
+  { "id": "c1", "tipo": "PF", "nome": "Maria Silva", "documento": "123.456.789-00", "email": "maria@example.com", "telefone": "(11) 90000-1111", "area": "Cível", "responsavel": "Dr. João" },
+  { "id": "c2", "tipo": "PJ", "nome": "Acme Ltda", "documento": "12.345.678/0001-90", "email": "contato@acme.com", "telefone": "(11) 90000-2222", "area": "Trabalhista", "responsavel": "Dra. Ana" },
+  { "id": "c3", "tipo": "PF", "nome": "Carlos Souza", "documento": "987.654.321-00", "email": "carlos@example.com", "telefone": "(11) 90000-3333", "area": "Tributário", "responsavel": "Dr. Pedro" },
+  { "id": "c4", "tipo": "PF", "nome": "Ana Pereira", "documento": "111.222.333-44", "email": "ana@example.com", "telefone": "(11) 95555-4444", "area": "Cível", "responsavel": "Dra. Bia" },
+  { "id": "c5", "tipo": "PJ", "nome": "BetaTech S/A", "documento": "98.765.432/0001-10", "email": "legal@betatech.com", "telefone": "(11) 98888-7777", "area": "Empresarial", "responsavel": "Dr. Lucas" },
+  { "id": "c6", "tipo": "PF", "nome": "Paulo Lima", "documento": "555.666.777-88", "email": "paulo@example.com", "telefone": "(11) 94444-3333", "area": "Cível", "responsavel": "Dra. Bia" },
+  { "id": "c7", "tipo": "PJ", "nome": "Gamma Comércio ME", "documento": "22.333.444/0001-55", "email": "contato@gamma.com", "telefone": "(11) 93333-2222", "area": "Trabalhista", "responsavel": "Dr. João" },
+  { "id": "c8", "tipo": "PF", "nome": "Fernanda Rocha", "documento": "222.333.444-55", "email": "fernanda@example.com", "telefone": "(11) 97777-1111", "area": "Família", "responsavel": "Dra. Ana" },
+  { "id": "c9", "tipo": "PF", "nome": "Rafael Nunes", "documento": "333.444.555-66", "email": "rafael@example.com", "telefone": "(11) 96666-2222", "area": "Cível", "responsavel": "Dr. Pedro" },
+  { "id": "c10", "tipo": "PJ", "nome": "Delta Serviços Ltda", "documento": "55.666.777/0001-88", "email": "juridico@delta.com", "telefone": "(11) 92222-8888", "area": "Consumidor", "responsavel": "Dr. Lucas" },
+  { "id": "c11", "tipo": "PF", "nome": "Luciana Prado", "documento": "444.555.666-77", "email": "luciana@example.com", "telefone": "(11) 98888-1234", "area": "Cível", "responsavel": "Dra. Bia" },
+  { "id": "c12", "tipo": "PF", "nome": "Bruno Alves", "documento": "111.999.888-77", "email": "bruno@example.com", "telefone": "(11) 91111-2222", "area": "Trabalhista", "responsavel": "Dr. João" }
+]
+

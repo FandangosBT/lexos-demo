@@ -1,0 +1,8 @@
+[
+  { "id": "u1", "name": "Dr. João", "email": "joao@example.com", "role": "advogado" },
+  { "id": "u2", "name": "Dra. Ana", "email": "ana@example.com", "role": "advogado" },
+  { "id": "u3", "name": "Dr. Pedro", "email": "pedro@example.com", "role": "advogado" },
+  { "id": "u4", "name": "Dra. Bia", "email": "bia@example.com", "role": "advogado" },
+  { "id": "u5", "name": "Dr. Lucas", "email": "lucas@example.com", "role": "advogado" }
+]
+

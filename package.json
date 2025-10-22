@@ -1,0 +1,16 @@
+{
+  "name": "lexos-demo",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": [
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev:scraper & npm run dev:web",
+    "dev:web": "npm run -w @lexos/web dev",
+    "dev:scraper": "npm run -w @lexos/scraper dev",
+    "build": "npm run -w @lexos/web build && npm run -w @lexos/scraper build",
+    "start": "npm run -w @lexos/scraper start & npm run -w @lexos/web start",
+    "demo:check": "node tools/demo-check.mjs"
+  }
+}

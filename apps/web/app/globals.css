@@ -1,0 +1,68 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body {
+  height: 100%;
+}
+
+:root {
+  --bg: 248 248 248;
+  --fg: 17 24 39;
+  --muted: 107 114 128;
+  --primary: 17 24 39;
+  --primary-contrast: 255 255 255;
+  --card: 255 255 255;
+  --border: 229 231 235;
+}
+
+.dark {
+  --bg: 17 24 39;
+  --fg: 229 231 235;
+  --muted: 156 163 175;
+  --primary: 229 231 235;
+  --primary-contrast: 17 24 39;
+  --card: 31 41 55;
+  --border: 55 65 81;
+}
+
+body { background-color: rgb(var(--bg)); color: rgb(var(--fg)); }
+
+.card {
+  @apply rounded-lg border shadow-sm;
+  background-color: rgb(var(--card));
+  border-color: rgb(var(--border));
+}
+
+.muted { color: rgb(var(--muted)); }
+
+/* Presentation mode hides banners/hints */
+.presentation .demo-banner { display: none; }
+
+/* Simple timeline styling */
+.timeline {
+  position: relative;
+}
+.timeline::before {
+  content: '';
+  position: absolute;
+  left: 10px;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: rgb(229 231 235);
+}
+.timeline-item {
+  position: relative;
+  padding-left: 28px;
+}
+.timeline-item::before {
+  content: '';
+  position: absolute;
+  left: 4px;
+  top: 6px;
+  width: 12px;
+  height: 12px;
+  border-radius: 9999px;
+  background: rgb(31 41 55);
+}
