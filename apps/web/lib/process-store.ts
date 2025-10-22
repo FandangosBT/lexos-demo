@@ -1,12 +1,14 @@
 "use client"
 import { onlyDigits } from './cnj'
 
+export type ProcessStatus = 'Em andamento' | 'Encerrado' | 'Aguardando movimentação'
+
 export type Process = {
   cnj: string
   cliente_id: string
   responsavel: string
   area?: string
-  status: string
+  status: ProcessStatus
 }
 
 export type Movement = { data?: string; date?: string; descricao?: string; description?: string }
@@ -117,4 +119,3 @@ export async function addAttachment(cnj: string, title: string, url: string): Pr
   list.push({ id: `${Date.now()}`, cnj, title, url, createdAt: new Date().toISOString() })
   localStorage.setItem(attachKey(cnj), JSON.stringify(list))
 }
-

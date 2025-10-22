@@ -2,7 +2,7 @@
 import * as React from 'react'
 import { useRouter } from 'next/navigation'
 import { maskCnj, isValidCnj } from '../../../lib/cnj'
-import { upsertProcess, type Process } from '../../../lib/process-store'
+import { upsertProcess, type Process, type ProcessStatus } from '../../../lib/process-store'
 
 type Client = { id: string; nome: string }
 type User = { id: string; name: string }
@@ -13,7 +13,7 @@ export default function NovoProcessoPage() {
   const [clienteId, setClienteId] = React.useState('')
   const [responsavel, setResponsavel] = React.useState('')
   const [area, setArea] = React.useState('Cível')
-  const [status, setStatus] = React.useState('Em andamento')
+  const [status, setStatus] = React.useState<ProcessStatus>('Em andamento')
   const [clients, setClients] = React.useState<Client[]>([])
   const [users, setUsers] = React.useState<User[]>([])
   const [error, setError] = React.useState<string | null>(null)
@@ -72,10 +72,10 @@ export default function NovoProcessoPage() {
         </div>
         <div>
           <label className="text-sm">Status</label>
-          <select className="w-full rounded border px-3 py-2" value={status} onChange={(e)=>setStatus(e.target.value)}>
-            <option>Em andamento</option>
-            <option>Encerrado</option>
-            <option>Aguardando movimentação</option>
+          <select className="w-full rounded border px-3 py-2" value={status} onChange={(e)=>setStatus(e.target.value as ProcessStatus)}>
+            <option value="Em andamento">Em andamento</option>
+            <option value="Encerrado">Encerrado</option>
+            <option value="Aguardando movimentação">Aguardando movimentação</option>
           </select>
         </div>
         <div className="sm:col-span-2">
@@ -85,4 +85,3 @@ export default function NovoProcessoPage() {
     </main>
   )
 }
-

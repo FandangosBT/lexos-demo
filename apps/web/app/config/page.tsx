@@ -32,12 +32,13 @@ export default function ConfigPage() {
   const [tab, setTab] = React.useState('geral')
   const [org, setOrg] = React.useState<Org | null>(null)
   const [users, setUsers] = React.useState<User[]>([])
-  const [integrations, setIntegrations] = React.useState<{ brevoKey?: string; evolutionUrl?: string; evolutionToken?: string }>(() => parse(localStorage.getItem(INTEGRATIONS_KEY), {}))
+  const [integrations, setIntegrations] = React.useState<{ brevoKey?: string; evolutionUrl?: string; evolutionToken?: string }>({})
   const [saved, setSaved] = React.useState(false)
 
   React.useEffect(() => {
     loadOrg().then(setOrg)
     loadUsers().then(setUsers)
+    try { setIntegrations(parse(localStorage.getItem(INTEGRATIONS_KEY), {})) } catch {}
   }, [])
 
   function saveOrg() {
@@ -146,4 +147,3 @@ export default function ConfigPage() {
     </main>
   )
 }
-
