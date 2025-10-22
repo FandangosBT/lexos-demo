@@ -16,8 +16,9 @@ Protótipo para demonstração: UI com dados mockados e busca real de CNJ no TJS
 - `apps/web/.env.local` — `NEXT_PUBLIC_DEMO_CNJ_SAMPLE` (CNJ amigável para demo)
 - `apps/scraper/.env.local` — delays, timeout, rate limit, user agents
 
-3) Instale os browsers do Playwright (para o scraper):
-- `npx playwright install chromium`
+3) Scraper (opcional – demo usa mock)
+- Por padrão no deploy (Vercel), o endpoint `/api/tjsp/:cnj` está em modo demo e retorna `captcha_required` para usar o botão “Ver exemplo”.
+- Para testes locais com scraper real, suba `@lexos/scraper` e defina `SCRAPER_API_URL` no web.
 
 ## Instalação
 - `npm --workspace @lexos/web install`
@@ -47,4 +48,3 @@ Veja `docs/CNJ_SAMPLES.md` e configure `NEXT_PUBLIC_DEMO_CNJ_SAMPLE`.
 
 ## Aviso legal
 Uso demonstrativo apenas, com processos públicos. Veja `apps/web/app/legal/page.tsx`.
-

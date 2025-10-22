@@ -45,10 +45,10 @@ Checklist para construir rapidamente um protótipo visual com dados mockados, ma
 - [x] Rate limit simples (1 req/15s) — `SCRAPER_RATE_LIMIT_MS`
 
 ## 5) Integração Web ↔ Scraper
-- [x] Variável `SCRAPER_API_URL` no web — `apps/web/.env.local.example`
+- [x] Endpoint `/api/tjsp/:cnj` em MODO DEMO por padrão (sem backend real)
 - [x] Página “Buscar CNJ” consome `/tjsp/:cnj` e exibe dados em cards/tabs — `apps/web/app/buscar/page.tsx`
 - [x] Fallback: se `captcha_required`, exibir dados demo (botão “Ver exemplo” carrega `/api/mock/processes/[cnj]`)
-- [x] Log mínimo no console (tempo e status) na busca real e no fallback
+- [x] Log mínimo no console (tempo e status) na busca (mock/real)
 
 ## 6) Roteiro de Demonstração
 - [x] Mostrar Home, navegação e consistência visual — `apps/web/app/page.tsx`
