@@ -18,6 +18,7 @@ export function Navbar({ onToggleSidebar }: { onToggleSidebar?: () => void }) {
           <nav className="hidden md:flex items-center gap-4 text-sm">
             <Link href="/clientes">Clientes</Link>
             <Link href="/processos">Processos</Link>
+            <Link href="/agenda">Agenda</Link>
             <Link href="/buscar">Buscar CNJ</Link>
             <Link href="/dashboard">Dashboard</Link>
             {!!user && user.role !== 'estagiario' && (

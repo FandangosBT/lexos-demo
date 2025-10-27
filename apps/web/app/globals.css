@@ -66,3 +66,9 @@ body { background-color: rgb(var(--bg)); color: rgb(var(--fg)); }
   border-radius: 9999px;
   background: rgb(31 41 55);
 }
+
+/* Print helpers */
+@media print {
+  header, footer, .no-print { display: none !important; }
+  body { background: #fff; color: #000; }
+}
